@@ -1,0 +1,55 @@
+# DATA TYPES:
+defines the type of data a variable is storing.
+1. number
+2. string
+3. boolean
+4. undefined
+5. null
+6. bigint - large value (safe range) (2^53 - 1)
+7. symbol - a function, whenever called returns a unique value.
+
+-> falsy: '-0', '_', '+0n', '-0n', 'doc.write', 'null - intentional absence of value', 'undefined - initial absence of value', 'NaN'
+-> truthy:  
+
+
+# OPERATORS
+1. Arithmatic - +, -, /, *, **, %
+2. Logical
+3. Bitwise
+4. Conditional/ Comparision - !=, ==, ===, <=, >=, >, <
+5. Relational
+6. Assignment - =,+=, -=, *=, /=, %=, **=
+7. Unary - ++, --
+8. Ternary
+
+# Short circuit:
+stop computation whenever it can give us the output, saving the computation time.
+
+#functions:
+reusable block of code which can be used again and again
+function funcName() {
+  //block
+}
+
+Parameters: act as a variables
+Arguments: actual values given while we call the function
+
+# Types of functions:
+1. Named function: has function keyword and have a identifier.
+2. Anonymous: without identifier, stored inside a variable
+3. Function Expression: assigned to a variable.
+4. First class citizen function: will also be treated like a variable.
+5. Higher order function: returns a functions or accepts a function as arg.
+6. CallBack Function: passed as an Argument to another function.
+7. Arrow function: explicitely created to use callback function. using => operator.
+(params) => { }
+      
+# arrow function vs normal function:
+1. arrow function dont have argument objects,a object which holds whatever the arguments we have passed.
+2. 
+
+# Scopes:
+1. Global 
+2. Local -> function -> block
+
+#Hoisting:
